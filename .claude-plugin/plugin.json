@@ -1,0 +1,10 @@
+{
+  "name": "yandex-direct-skills",
+  "version": "0.1.0",
+  "description": "Скиллы для проверки кампаний в Яндекс Директе: аудит ЕПК по выгрузке в Excel и перехват трафика автотаргетингом между группами.",
+  "author": { "name": "cpa-jedi", "url": "https://t.me/cpa_jedi_notes" },
+  "homepage": "https://github.com/cpa-jedi/yandex-direct-skills",
+  "repository": "https://github.com/cpa-jedi/yandex-direct-skills",
+  "license": "MIT",
+  "keywords": ["yandex-direct", "ppc", "epk", "autotargeting"]
+}

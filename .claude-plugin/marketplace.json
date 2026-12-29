@@ -1,0 +1,8 @@
+{
+  "name": "cpa-jedi",
+  "owner": { "name": "cpa-jedi" },
+  "metadata": { "description": "Скиллы для Яндекс Директа" },
+  "plugins": [
+    { "name": "yandex-direct-skills", "source": "./", "description": "Аудит ЕПК по выгрузке в Excel и проверка перехвата трафика автотаргетингом" }
+  ]
+}
